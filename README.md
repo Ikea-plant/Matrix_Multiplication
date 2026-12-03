@@ -6,7 +6,7 @@ The optimized implementation leverages **Cache Blocking (Loop Tiling)** and **AR
 
 ---
 
-## 🚀 Key Features & Optimizations
+##  Key Features & Optimizations
 
 1. **Naive Baseline (`matrixMultiplyNaive`)**: 
    - Standard triple-nested loop implementation ($O(N^3)$).
@@ -25,14 +25,14 @@ The optimized implementation leverages **Cache Blocking (Loop Tiling)** and **AR
 
 ---
 
-## 🛠️ Prerequisites
+##  Prerequisites
 
 * **Hardware**: Mac with Apple Silicon (M1, M2, M3, or M4 series) or any ARM64-based processor supporting NEON.
 * **Compiler**: `clang++` (via Xcode Command Line Tools) or `g++` supporting C++11 or later.
 
 ---
 
-## 💻 Compilation & Usage
+##  Compilation & Usage
 
 To get accurate benchmark results, make sure to compile with optimization flags enabled (`-O3`). 
 
@@ -55,7 +55,7 @@ To get accurate benchmark results, make sure to compile with optimization flags 
 
 ---
 
-## 📊 Example Output
+##  Example Output
 
 Running the benchmark on an Apple Silicon Mac produces output similar to the following:
 
@@ -72,7 +72,7 @@ Verification: PASSED
 
 ---
 
-## 📂 Repository Structure
+##  Repository Structure
 
 ```text
 .
@@ -82,7 +82,7 @@ Verification: PASSED
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - [ ] Add multi-threading using Grand Central Dispatch (GCD) or OpenMP to utilize all performance cores.
 - [ ] Explore Apple's Accelerate framework (`cblas_sgemm`) / AMX co-processor as a theoretical upper-bound comparison.
